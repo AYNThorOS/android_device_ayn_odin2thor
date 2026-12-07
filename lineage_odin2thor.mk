@@ -18,10 +18,6 @@ PRODUCT_DEVICE := odin2thor
 PRODUCT_MANUFACTURER := AYN
 PRODUCT_BRAND := AYN
 PRODUCT_MODEL := Thor
-PRODUCT_SYSTEM_DEVICE := thor
-PRODUCT_SYSTEM_NAME := Thor
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    SystemDevice=Thor \
-    SystemName=thor \
     DeviceProduct=odin2thor
