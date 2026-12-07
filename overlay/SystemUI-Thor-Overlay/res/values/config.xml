@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ThorOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Two brightness sliders in Quick Settings, the screens mode and the bottom screen tile. -->
+    <bool name="config_dualScreenBrightness">true</bool>
+</resources>
