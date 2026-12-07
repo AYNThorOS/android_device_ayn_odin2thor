@@ -21,4 +21,10 @@
             <density>320</density>
         </density>
     </densityMapping>
+    <!-- The bottom panel (CH13726A) has to switch its frame RAM with the refresh rate,
+         which blanks it for a moment. Like AYN's firmware, keep it at the rate set in
+         Settings instead of following the content. -->
+    <refreshRate>
+        <disableRefreshRateSwitching>true</disableRefreshRateSwitching>
+    </refreshRate>
 </displayConfiguration>

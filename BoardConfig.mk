@@ -12,6 +12,8 @@ include device/ayn/qcs8550-common/BoardConfigCommon.mk
 TARGET_SCREEN_DENSITY := 360
 
 # DTBO
+# The Thor GPT has 24 MiB dtbo_a/dtbo_b partitions.
+BOARD_DTBOIMG_PARTITION_SIZE := 25165824
 TARGET_MERGE_DTBOS_WILDCARD := *ayn-odin2-thor*
 
 # Properties
