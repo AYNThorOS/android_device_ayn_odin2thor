@@ -5,6 +5,10 @@ bluetooth.device.default_name=Thor
 debug.sf.ignore_hwc_physical_display_orientation=true
 ro.surface_flinger.primary_display_orientation=ORIENTATION_90
 ro.surface_flinger.secondary_display_orientation=ORIENTATION_90
+# The bottom panel's frame RAM setting must match its refresh rate, and the
+# composer lowering it to 60 Hz whenever the screen is idle switched it back
+# and forth several times a second. Only Android changes the refresh rate.
+vendor.display.disable_dynamic_fps=1
 
 # Graphics
 ro.surface_flinger.game_default_frame_rate_override=120
