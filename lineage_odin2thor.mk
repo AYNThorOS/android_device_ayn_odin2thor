@@ -23,5 +23,8 @@ PRODUCT_MANUFACTURER := AYN
 PRODUCT_BRAND := AYN
 PRODUCT_MODEL := Thor
 
+# The stock firmware (Thor_V1.0.0.377_20260206) sets no ro.build.fingerprint;
+# init derives this one from its odm identity and build ids.
 PRODUCT_BUILD_PROP_OVERRIDES += \
+    BuildFingerprint=qti/kalama/kalama:13/TKQ1.231222.001/eng.Thor.20260206.163241:user/release-keys \
     DeviceProduct=odin2thor
