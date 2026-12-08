@@ -21,7 +21,12 @@ PRODUCT_COPY_FILES += \
 # IDC
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/fts_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts.idc \
-    $(LOCAL_PATH)/configs/idc/fts_ts_secondary.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts_secondary.idc
+    $(LOCAL_PATH)/configs/idc/fts_ts_secondary.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts_secondary.idc \
+    $(LOCAL_PATH)/configs/idc/gpio-keys.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/gpio-keys.idc \
+    $(LOCAL_PATH)/configs/idc/kalama-qrd-snd-card_Button_Jack.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/kalama-qrd-snd-card_Button_Jack.idc \
+    $(LOCAL_PATH)/configs/idc/kalama-qrd-snd-card_Headset_Jack.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/kalama-qrd-snd-card_Headset_Jack.idc \
+    $(LOCAL_PATH)/configs/idc/pmic_pwrkey.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/pmic_pwrkey.idc \
+    $(LOCAL_PATH)/configs/idc/pmic_resin.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/pmic_resin.idc
 
 # Overlay
 PRODUCT_PACKAGES += \
