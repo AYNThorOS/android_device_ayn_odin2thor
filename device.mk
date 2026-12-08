@@ -18,6 +18,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/display_id_4630946482288158084.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946482288158084.xml \
     $(LOCAL_PATH)/configs/display/display_layout_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_layout_configuration.xml
 
+# Gamepad MCU firmware: the thor-gamepad driver keeps the MCU on this image.
+PRODUCT_COPY_FILES += \
+    hardware/ayn/firmware/moorechip-mcu/prebuilt/thor-gamepad-mcu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/thor-gamepad-mcu.bin
+
 # IDC
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/fts_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts.idc \
