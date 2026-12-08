@@ -25,6 +25,13 @@
          which blanks it for a moment. Like AYN's firmware, keep it at the rate set in
          Settings instead of following the content. -->
     <refreshRate>
+        <!-- Battery saver: both screens at 60 Hz. -->
+        <lowPowerSupportedModes>
+            <point>
+                <first>60</first>
+                <second>60</second>
+            </point>
+        </lowPowerSupportedModes>
         <disableRefreshRateSwitching>true</disableRefreshRateSwitching>
     </refreshRate>
 </displayConfiguration>

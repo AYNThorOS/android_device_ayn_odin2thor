@@ -11,4 +11,13 @@
             <density>320</density>
         </density>
     </densityMapping>
+    <refreshRate>
+        <!-- Battery saver: both screens at 60 Hz. -->
+        <lowPowerSupportedModes>
+            <point>
+                <first>60</first>
+                <second>60</second>
+            </point>
+        </lowPowerSupportedModes>
+    </refreshRate>
 </displayConfiguration>
