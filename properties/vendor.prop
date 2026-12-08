@@ -9,6 +9,11 @@ ro.surface_flinger.secondary_display_orientation=ORIENTATION_90
 # composer lowering it to 60 Hz whenever the screen is idle switched it back
 # and forth several times a second. Only Android changes the refresh rate.
 vendor.display.disable_dynamic_fps=1
+# Let Android lower the top screen to 60 Hz once nothing has changed on it for a
+# second, and go back to 120 Hz as soon as it is touched. The bottom screen keeps
+# one rate (see its display config).
+ro.surface_flinger.set_idle_timer_ms=1000
+ro.surface_flinger.set_touch_timer_ms=200
 
 # Graphics
 ro.surface_flinger.game_default_frame_rate_override=120
