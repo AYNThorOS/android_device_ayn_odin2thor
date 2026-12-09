@@ -53,9 +53,6 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     lineage.updater.uri=https://dl.ilovekt.com/thoros/updater/odin2thor.json
 
-# Vibrator
-$(call soong_config_set_bool,qti_vibrator,use_effect_stream,true)
-
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/ayn/qcs8550-common/common.mk)
 
