@@ -20,7 +20,7 @@ PRODUCT_COPY_FILES += \
 
 # Gamepad MCU firmware: the thor-gamepad driver keeps the MCU on this image.
 PRODUCT_COPY_FILES += \
-    hardware/ayn/firmware/moorechip-mcu/prebuilt/thor-gamepad-mcu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/thor-gamepad-mcu.bin
+    hardware/ayn/firmware/thor-gamepad-mcu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/thor-gamepad-mcu.bin
 
 # IDC
 PRODUCT_COPY_FILES += \
