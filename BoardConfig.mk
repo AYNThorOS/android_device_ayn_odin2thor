@@ -5,6 +5,12 @@
 
 DEVICE_PATH := device/ayn/odin2thor
 
+# Google apps (MindTheGapps in vendor/gapps) are built in when synced, so the
+# product partition needs no free space reserved for flashing them later.
+ifneq ($(wildcard vendor/gapps/arm64/arm64-vendor.mk),)
+WITH_GMS := true
+endif
+
 # Include the common OEM chipset BoardConfig.
 include device/ayn/qcs8550-common/BoardConfigCommon.mk
 

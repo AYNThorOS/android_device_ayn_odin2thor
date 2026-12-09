@@ -17,6 +17,9 @@ TARGET_UNOFFICIAL_BUILD_ID := ThorOS
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_tablet_wifionly.mk)
 
+# Google apps (MindTheGapps), when vendor/gapps is synced.
+$(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
+
 PRODUCT_NAME := lineage_odin2thor
 PRODUCT_DEVICE := odin2thor
 PRODUCT_MANUFACTURER := AYN
