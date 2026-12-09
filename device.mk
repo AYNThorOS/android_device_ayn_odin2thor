@@ -49,6 +49,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
+# Updater: ThorOS builds are hosted on its own server, not on download.lineageos.org.
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    lineage.updater.uri=https://dl.ilovekt.com/thoros/updater/odin2thor.json
+
 # Vibrator
 $(call soong_config_set_bool,qti_vibrator,use_effect_stream,true)
 
