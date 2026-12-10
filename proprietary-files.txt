@@ -77,3 +77,6 @@ vendor/etc/display/qdcm_calib_data_icna3520_amoled_panel_with_DSC.json
 
 # Sensors
 vendor/etc/sensors/config/kailua_hdk_sh5001_0.json
+
+# WiFi firmware - from Odin2P.20250312.203450 NON-HLOS.bin; the Thor modem's copy breaks WPA3-SAE on 6 GHz
+modem/image/kiwi/amss20.bin:vendor/firmware/kiwi/amss20.bin|9b4f162b1c2039c3e6bae0c38b87a7b47fbdb8f8
