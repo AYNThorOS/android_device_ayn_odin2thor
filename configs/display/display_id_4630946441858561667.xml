@@ -4,6 +4,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <displayConfiguration>
+    <!-- Display.getName(): tells apps which screen is which. -->
+    <name>Top screen</name>
     <densityMapping>
         <density>
             <width>1080</width>
