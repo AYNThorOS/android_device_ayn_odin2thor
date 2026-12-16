@@ -22,6 +22,13 @@ TARGET_SCREEN_DENSITY := 360
 BOARD_DTBOIMG_PARTITION_SIZE := 25165824
 TARGET_MERGE_DTBOS_WILDCARD := *ayn-odin2-thor*
 
+# Power
+# Double tap to wake on the top screen: its FocalTech panel stays in gesture mode when the screen
+# turns off and sends KEY_POWER on a double tap.
+SOONG_CONFIG_NAMESPACES += qtipower
+SOONG_CONFIG_qtipower += tap_to_wake_node
+SOONG_CONFIG_qtipower_tap_to_wake_node := /sys/devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a90000.i2c/i2c-3/3-0038/fts_gesture_mode
+
 # Properties
 DEVICE_PROPERTIES_PATH := $(DEVICE_PATH)/properties
 TARGET_VENDOR_PROP += $(DEVICE_PROPERTIES_PATH)/vendor.prop
