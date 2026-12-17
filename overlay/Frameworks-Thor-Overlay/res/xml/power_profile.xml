@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <device name="Android">
     <item name="none">0</item>
-    <item name="screen.on">176</item>
-    <item name="screen.full">460</item>
+    <!-- One entry per built-in display, indexed by logical display id:
+         BatteryStats sizes its per-display arrays from these, and the Thor
+         has two (0 = top, 1 = bottom). Display 0 keeps the old single-screen
+         values; display 1 is scaled by panel area (3.92" vs 6") until it is
+         measured. -->
+    <item name="screen.on.display0">176</item>
+    <item name="screen.full.display0">460</item>
+    <item name="screen.on.display1">75</item>
+    <item name="screen.full.display1">200</item>
     <array name="cpu.clusters.cores">
         <value>3</value>
         <value>4</value>

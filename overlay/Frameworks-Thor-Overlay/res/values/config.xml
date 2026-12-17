@@ -22,4 +22,9 @@
 
     <!-- Whether device supports double tap to wake -->
     <bool name="config_supportDoubleTapWake">true</bool>
+
+    <!-- AOSP's default names com.android.server.location.ComprehensiveCountryDetector, but the
+         class lives in ...location.countrydetector, so loading it fails on every boot and the
+         service falls back to the same class. Name it correctly. -->
+    <string name="config_customCountryDetector" translatable="false">com.android.server.location.countrydetector.ComprehensiveCountryDetector</string>
 </resources>
