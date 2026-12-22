@@ -1,0 +1,11 @@
+#
+# SPDX-FileCopyrightText: The ThorOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# gpio-keys: Volume Up and the AYN button. The lid is a switch (SW_LID).
+
+key 115   VOLUME_UP
+# The AYN button wakes the Thor like the power button. Its GPIO is already a
+# wakeup source in the kernel; awake, Thor Center's key handler acts on it.
+key 194   F24               WAKE

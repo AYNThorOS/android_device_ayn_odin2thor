@@ -32,6 +32,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/pmic_pwrkey.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/pmic_pwrkey.idc \
     $(LOCAL_PATH)/configs/idc/pmic_resin.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/pmic_resin.idc
 
+# Keylayout
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/keylayout/gpio-keys.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/gpio-keys.kl
+
 # Overlay
 PRODUCT_PACKAGES += \
     Frameworks-Thor-Overlay \
