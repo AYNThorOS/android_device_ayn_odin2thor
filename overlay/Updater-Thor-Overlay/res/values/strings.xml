@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The ThorOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Thor OS builds come from Thor OS, not from download.lineageos.org: its links, not LineageOS'. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="menu_changelog_url" translatable="false">https://aynthoros.github.io/changelog</string>
+    <string name="menu_downloads_url" translatable="false">https://aynthoros.github.io/#download</string>
+    <string name="report_issue_url" translatable="false">https://github.com/AYNThorOS/android_device_ayn_odin2thor/issues</string>
+    <string name="blocked_update_info_url" translatable="false">https://aynthoros.github.io/wiki/updating</string>
+</resources>

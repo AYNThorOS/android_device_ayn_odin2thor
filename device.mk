@@ -41,7 +41,8 @@ PRODUCT_PACKAGES += \
     Frameworks-Thor-Overlay \
     Settings-Thor-Overlay \
     LineageSDK-Thor-Overlay \
-    SystemUI-Thor-Overlay
+    SystemUI-Thor-Overlay \
+    Updater-Thor-Overlay
 
 $(call inherit-product, hardware/ayn/overlay/dualscreen/dualscreen.mk)
 
